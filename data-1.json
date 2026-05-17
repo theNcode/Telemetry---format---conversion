@@ -1,0 +1,13 @@
+{
+  "deviceID": "abc123",
+  "deviceType": "sensor",
+  "timestamp": "2024-01-15T10:30:45Z",
+  "location": {
+    "latitude": 12.34,
+    "longitude": 56.78
+  },
+  "metrics": {
+    "cpu": 80,
+    "memory": 60
+  }
+}

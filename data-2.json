@@ -1,0 +1,15 @@
+{
+  "device": {
+    "id": "abc123",
+    "type": "sensor"
+  },
+  "eventTime": "2024-01-15T10:30:45Z",
+  "geo": {
+    "lat": 12.34,
+    "lon": 56.78
+  },
+  "system": {
+    "cpuUsage": 80,
+    "memoryUsage": 60
+  }
+}
